@@ -1,0 +1,227 @@
+.account-page {
+  padding: 80px 15px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #111;
+}
+
+/* Title */
+.account-title {
+  font-size: 42px;
+  letter-spacing: 6px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+/* Tabs */
+.account-tabs {
+  gap: 60px;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  letter-spacing: 2px;
+  padding-bottom: 10px;
+  cursor: pointer;
+  color: #777;
+  position: relative;
+}
+
+.tab-btn.active {
+  color: #111;
+  font-weight: 500;
+}
+
+.tab-btn.active::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: #111;
+  bottom: -10px;
+  left: 0;
+}
+
+/* Divider */
+.tab-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e5e5e5;
+  margin: 30px 0;
+}
+
+/* Text */
+.account-text {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #222;
+}
+
+.account-text p {
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .account-title {
+    font-size: 32px;
+    letter-spacing: 4px;
+  }
+
+  .account-tabs {
+    gap: 30px;
+  }
+
+  .account-text {
+    font-size: 13px;
+  }
+}
+.register-form {
+  padding: 60px 15px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+}
+
+/* Labels */
+.register-form label {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+/* Input Style */
+.custom-input {
+  border: none;
+  border-bottom: 1px solid #d6d6d6;
+  border-radius: 0;
+  padding: 8px 2px;
+  font-size: 15px;
+  box-shadow: none;
+}
+
+/* Remove bootstrap focus */
+.custom-input:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom: 1px solid #111;
+}
+
+/* Dropdown arrow minimal look */
+.custom-input select {
+  appearance: none;
+}
+
+/* Responsive spacing */
+@media (max-width: 576px) {
+  .register-form {
+    padding: 40px 10px;
+  }
+}
+.additional-details {
+  padding: 40px 15px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+}
+
+/* Label */
+.additional-details label {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Info icon */
+.info-icon {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #aaa;
+  border-radius: 50%;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+  cursor: pointer;
+}
+
+/* Input underline style */
+.custom-input {
+  border: none;
+  border-bottom: 1px solid #d6d6d6;
+  border-radius: 0;
+  padding: 8px 2px;
+  font-size: 15px;
+  box-shadow: none;
+}
+
+/* Focus */
+.custom-input:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom: 1px solid #111;
+}
+
+/* Dropdown arrow minimal */
+select.custom-input {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23777' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0 center;
+  background-size: 10px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .additional-details {
+    padding: 30px 10px;
+  }
+}
+.continue-btn-wrapper {
+  margin: 60px auto;
+  max-width: 700px;
+}
+
+/* Button style */
+.continue-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 18px 0;
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: 500;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect (luxury feel) */
+.continue-btn:hover {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Focus reset */
+.continue-btn:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* Mobile spacing */
+@media (max-width: 576px) {
+  .continue-btn-wrapper {
+    margin: 40px 15px;
+  }
+
+  .continue-btn {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+}
+.signin-form {
+  margin-top: 20px;
+}
